@@ -166,6 +166,18 @@ Python • NLP • Embeddings • LLMs • Streamlit • Regulatory Tech • Tim
 
 ---
 
+### 🛡️ [CyberLab — AI Security & Adversarial ML Lab](https://github.com/Yuri-Fernando/CyberLab)
+
+Laboratório de segurança que cobre o ciclo completo — do pentest clássico ao **Adversarial ML** e à **detecção de fraude por IA generativa**. Principal projeto de AI Security do portfólio.
+
+Implementa, do zero em NumPy/scikit-learn, ataques e defesas de Machine Learning: data e **clean-label poisoning**, evasão **FGSM/PGD**, transferability, **model extraction/inversion**, **membership inference**, adversarial training, defensive distillation, **watermarking**, **DP-SGD** e **MLSecOps** (drift/monitoring, incident response). Na frente de fraude por IA: **voz clonada (MFCC/anti-spoofing)**, **deepfake de vídeo**, **forense de imagem (ELA)**, **phishing (URL/LLM-as-judge)** e **cadeia de custódia**. Governança com MITRE ATLAS, OWASP ML Top 10, NIST AI RMF, ISO/IEC 42001 e EU AI Act. Cobertura validada por **20/20 testes E2E**.
+
+Python • scikit-learn • NumPy • librosa • OpenCV • Adversarial ML • MLSecOps • Deepfake Detection • AI Governance
+
+🔗 [Repositório](https://github.com/Yuri-Fernando/CyberLab)
+
+---
+
 ## Outros Projetos Relevantes
 
 | Projeto | Área | Foco técnico |
@@ -182,7 +194,6 @@ Python • NLP • Embeddings • LLMs • Streamlit • Regulatory Tech • Tim
 | [Voice Anti-Spoofing](https://github.com/Yuri-Fernando/Voice-Anti-Spoofing) | AI Security | DSP • Deep Learning • Voice Biometrics • PAD • Audio Deepfake Detection |
 | [AuraSense](https://github.com/Yuri-Fernando/AuraSense) | AI + Signal Processing | DSP • Machine Learning • Sensor Data • Intelligent Systems |
 | [QAOA Portfolio](https://github.com/Yuri-Fernando/Projeto-Quantico-QAOA) | Quantum Computing | Qiskit • QAOA • QUBO • Portfolio Optimization |
-| [CyberLab](https://github.com/Yuri-Fernando/CyberLab) | AI Security / Cybersecurity | Adversarial ML • FGSM/PGD • Model Extraction/Inversion • DP-SGD • Deepfake & Voice Detection • MITRE ATLAS • OWASP ML Top 10 • NIST AI RMF |
 | [Agente-RAG](https://github.com/Yuri-Fernando/Agente-RAG) | RAG / Automation | n8n • RAG • Google Drive • Telegram • Semantic Search |
 | [AgenteMCP](https://github.com/Yuri-Fernando/AgenteMCP) | Agentic AI | MCP • n8n • LLMs • Dynamic Tool Selection |
 | [Multi-Agent Customer Insights](https://github.com/Yuri-Fernando/Multi-Agent-Customer-Insights-OpenAI-Version) | Multi-Agent AI | Research • Analysis • Strategy • Orchestration |
@@ -246,6 +257,30 @@ LangChain • LangGraph • Agno • CrewAI • OpenAI API • Claude API • RA
 </p>
 
 Machine Learning • Deep Learning • Reinforcement Learning • NLP • Computer Vision • Feature Engineering • Model Evaluation • Explainable AI • Predictive Modeling • Anomaly Detection • Adversarial Machine Learning
+
+---
+
+## 🛡️ Cybersecurity & AI Security
+
+<p>
+<img src="https://img.shields.io/badge/Adversarial_ML-B91C1C?style=flat-square"/>
+<img src="https://img.shields.io/badge/MLSecOps-7C2D12?style=flat-square"/>
+<img src="https://img.shields.io/badge/MITRE_ATLAS-D32F2F?style=flat-square"/>
+<img src="https://img.shields.io/badge/OWASP_ML_Top_10-000000?style=flat-square&logo=owasp&logoColor=white"/>
+<img src="https://img.shields.io/badge/NIST_AI_RMF-1E3A8A?style=flat-square"/>
+<img src="https://img.shields.io/badge/ISO%2FIEC_42001-374151?style=flat-square"/>
+<img src="https://img.shields.io/badge/Deepfake_Detection-6D28D9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=gnu&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux_Hardening-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+</p>
+
+**Ofensiva & Defensiva:** Pentest • Reconhecimento (Nmap) • Brute Force • Malware Simulado • Linux Hardening • Defense in Depth • Incident Response
+
+**AI / ML Security:** Adversarial ML • Data & Clean-Label Poisoning • Evasion (FGSM/PGD) • Model Extraction/Inversion • Membership Inference • Adversarial Training • Defensive Distillation • Model Watermarking • Differential Privacy (DP-SGD) • MLSecOps • Drift Monitoring
+
+**Fraude por IA Generativa & Forense:** Deepfake Detection (vídeo) • Voice Cloning / Anti-Spoofing (MFCC) • AI-Generated Text & Phishing Detection • Image Forensics (ELA) • Chain of Custody • Digital Forensics
+
+**Threat Modeling & Governança:** MITRE ATLAS • OWASP ML Security Top 10 • NIST AI RMF • ISO/IEC 42001 • EU AI Act • LGPD
 
 ---
 
