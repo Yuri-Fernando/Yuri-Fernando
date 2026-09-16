@@ -182,7 +182,7 @@ Python • NLP • Embeddings • LLMs • Streamlit • Regulatory Tech • Tim
 | [Voice Anti-Spoofing](https://github.com/Yuri-Fernando/Voice-Anti-Spoofing) | AI Security | DSP • Deep Learning • Voice Biometrics • PAD • Audio Deepfake Detection |
 | [AuraSense](https://github.com/Yuri-Fernando/AuraSense) | AI + Signal Processing | DSP • Machine Learning • Sensor Data • Intelligent Systems |
 | [QAOA Portfolio](https://github.com/Yuri-Fernando/Projeto-Quantico-QAOA) | Quantum Computing | Qiskit • QAOA • QUBO • Portfolio Optimization |
-| [CyberLab](https://github.com/Yuri-Fernando/CyberLab) | Cybersecurity | Linux • Nmap • Hardening • Security Automation |
+| [CyberLab](https://github.com/Yuri-Fernando/CyberLab) | AI Security / Cybersecurity | Adversarial ML • FGSM/PGD • Model Extraction/Inversion • DP-SGD • Deepfake & Voice Detection • MITRE ATLAS • OWASP ML Top 10 • NIST AI RMF |
 | [Agente-RAG](https://github.com/Yuri-Fernando/Agente-RAG) | RAG / Automation | n8n • RAG • Google Drive • Telegram • Semantic Search |
 | [AgenteMCP](https://github.com/Yuri-Fernando/AgenteMCP) | Agentic AI | MCP • n8n • LLMs • Dynamic Tool Selection |
 | [Multi-Agent Customer Insights](https://github.com/Yuri-Fernando/Multi-Agent-Customer-Insights-OpenAI-Version) | Multi-Agent AI | Research • Analysis • Strategy • Orchestration |
@@ -199,7 +199,6 @@ Python • NLP • Embeddings • LLMs • Streamlit • Regulatory Tech • Tim
 | [YTDL4EDU](https://github.com/Yuri-Fernando/YTDL4EDU) | Automation / Education | Python • yt-dlp • Media Processing |
 | [IA Agentica](https://github.com/Yuri-Fernando/IA_Agentica) | Agentic AI Infrastructure | Agents • Skills • MCP Servers • Git Submodules |
 | [Projetos Pessoais](https://github.com/Yuri-Fernando/Projetos_Pessoais) | Portfolio Hub | AI • Data • Automation • Research |
-| [GrokBot](https://github.com/Yuri-Fernando/GrokBot) | AI Systems | Agent / AI experimentation |
 | [Profile README](https://github.com/Yuri-Fernando/Yuri-Fernando) | Portfolio | GitHub profile and technical positioning |
 
 <details>
@@ -353,6 +352,7 @@ Adversarial Examples • Evasion Attacks • Data Poisoning • Model Extraction
 
 | Projeto | Aplicação |
 |---|---|
+| [CyberLab](https://github.com/Yuri-Fernando/CyberLab) | Adversarial ML end-to-end • Poisoning • FGSM/PGD • Model Extraction/Inversion • Membership Inference • DP-SGD • MLSecOps • Deepfake/Voice/Text Detection • MITRE ATLAS • OWASP ML Top 10 • NIST AI RMF • ISO/IEC 42001 |
 | [ThemisAI](https://github.com/Yuri-Fernando/ThemisAI) | Governance gates • Model security • Adversarial evaluation |
 | [VisionGuard](https://github.com/Yuri-Fernando/OOP_Project) | FGSM • PGD • Adversarial patches • Computer Vision |
 | [RiskCredit](https://github.com/Yuri-Fernando/RiskCredit) | Feature manipulation • Evasion • Tabular ML |
