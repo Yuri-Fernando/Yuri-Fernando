@@ -3,7 +3,7 @@
 
 # Yuri Fernando Dubbern
 
-### AI/ML & Data Engineer · Cloud & Platform Engineering · Software & Solution Architecture · Applied AI Research
+### AI/ML & Data Engineer · Cloud & Platform · Solution Architecture · AI Research
 
 Mestre em Engenharia Elétrica e Doutorando em Ciência da Computação (UFSCar)
 
@@ -40,13 +40,15 @@ desmontados com verificação ficam no lugar de promessas.
 
 ## Atualmente
 
-- 🔬 **Pesquisa:** doutorado em Ciência da Computação na UFSCar, com IA aplicada, sistemas inteligentes e aplicações orientadas a dados.
-- ☁️ **Plataforma multicloud:** o [Master Cloud 360](https://github.com/Yuri-Fernando/Master-Cloud-360) usa a mesma IaC do emulador local à nuvem real. Já passou por AWS, Azure (Databricks, Unity Catalog, Data Factory), Google Cloud e OCI em sessões curtas e destruídas, e mantém uma vitrine pública permanente.
-- 📊 **Dados e ML em produção simulada:** ciclo de vida de risco de crédito (treino, validação, registro, serving isolado e drift), lakehouse medallion e qualidade de dados.
-- 🎓 **Projetos acadêmicos:** mobilidade urbana com GTFS e análise geoespacial ([SIGTP](https://github.com/Yuri-Fernando/SIGTP-Smart-City)) e processador RISC-V do RTL ao GDSII ([championchip-rv32-sky130](https://github.com/Yuri-Fernando/championchip-rv32-sky130)).
-- 🚀 **Produtos em desenvolvimento:** um SaaS de marketing digital e o Jhones, um sistema multifuncional com módulos de trading, milhas, investimentos e um módulo de estudo estatístico de loterias (Mega-Sena).
-- 💼 **Mercado:** buscando posições em AI/ML Engineering, Data Engineering, Data Science e Cloud/Platform Engineering, levando para o time a mesma disciplina de evidência dos projetos.
-- 🧭 **Método:** SDD (Spec-Driven Development), em que spec, design e tasks vêm antes do código. ADRs, testes como contrato e README com o estado real de cada projeto.
+| | |
+|:---:|:---|
+| 🔬 | **Pesquisa** · doutorado em Ciência da Computação na UFSCar: IA aplicada, sistemas inteligentes e aplicações orientadas a dados |
+| ☁️ | **Plataforma multicloud** · Master Cloud 360: a mesma IaC do emulador à nuvem real em AWS, Azure (Databricks, Unity Catalog, Data Factory), Google Cloud e OCI, com sessões curtas destruídas e vitrine pública permanente |
+| 📊 | **Dados e ML** · ciclo de vida de risco de crédito (treino, validação, registro, serving isolado e drift), lakehouse medallion e qualidade de dados |
+| 🎓 | **Projetos acadêmicos** · mobilidade urbana com GTFS e análise geoespacial (SIGTP) e processador RISC-V do RTL ao GDSII (championchip) |
+| 🚀 | **Produtos em desenvolvimento** · SaaS de marketing digital e Jhones, sistema multifuncional com trading, milhas, investimentos e estudo estatístico de loterias |
+| 💼 | **Mercado** · em busca de posições em AI/ML Engineering, Data Engineering, Data Science e Cloud/Platform Engineering |
+| 🧭 | **Método** · SDD (Spec-Driven Development): spec, design e tasks antes do código, ADRs, testes como contrato e README com o estado real |
 
 ---
 
