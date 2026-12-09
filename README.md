@@ -1,32 +1,17 @@
+<!-- readme-standard: skip — README de perfil do GitHub, não de projeto -->
 <div align="center">
 
 # Yuri Fernando Dubbern
 
-### AI/ML & Data Engineer · Software & Solution Architecture · Applied AI Research
+### AI/ML & Data Engineer · Cloud & Platform Engineering · Software & Solution Architecture · Applied AI Research
 
-Pesquisador e doutorando em Ciência da Computação | AI Systems · Machine Learning · Data · Architecture · Automation
+Mestre em Engenharia Elétrica e doutorando em Ciência da Computação (UFSCar)
 
-<br>
-
-<a href="https://www.linkedin.com/in/yuridubbern">
-<img src="https://img.shields.io/badge/LinkedIn-Perfil%20Profissional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Yuri-Fernando">
-<img src="https://img.shields.io/badge/GitHub-Projetos-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://linktr.ee/yuri.f.dubbern">
-<img src="https://img.shields.io/badge/Linktree-Links-43E55A?style=for-the-badge&logo=linktree&logoColor=white"/>
-</a>
-<a href="http://lattes.cnpq.br/7151392692642166">
-<img src="https://img.shields.io/badge/Lattes-Pesquisa-1E6B8C?style=for-the-badge"/>
-</a>
-<a href="mailto:yuri_dubbern@hotmail.com">
-<img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/>
-</a>
-
-<br><br>
-
-Artificial Intelligence • Machine Learning • Data Engineering • Software Architecture • Distributed Systems • Cloud • MLOps • Intelligent Automation
+<a href="https://www.linkedin.com/in/yuridubbern"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/Yuri-Fernando?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="http://lattes.cnpq.br/7151392692642166"><img src="https://img.shields.io/badge/Lattes-1E6B8C?style=flat" alt="Lattes"></a>
+<a href="https://linktr.ee/yuri.f.dubbern"><img src="https://img.shields.io/badge/Linktree-43E55A?style=flat&logo=linktree&logoColor=white" alt="Linktree"></a>
+<a href="mailto:yuri_dubbern@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
 
 </div>
 
@@ -34,420 +19,219 @@ Artificial Intelligence • Machine Learning • Data Engineering • Software A
 
 ## Sobre
 
-Sou Mestre em Engenharia Elétrica e doutorando em Ciência da Computação pela UFSCar, com atuação em pesquisa aplicada e desenvolvimento de sistemas na interseção entre Inteligência Artificial, Machine Learning, Engenharia de Dados, Arquitetura de Software e Automação Inteligente.
+Trabalho na interseção entre Inteligência Artificial, dados e engenharia de plataforma. Minha profundidade principal está
+em **AI/ML e Data Engineering**: modelagem, avaliação, pipelines, lakehouse e governança de modelos. A partir desse
+núcleo, os projetos cobrem o sistema inteiro em que o modelo opera:
 
-Minha principal profundidade técnica está em AI/ML e Data. A partir desse núcleo, meus projetos avançam por backend engineering, sistemas distribuídos, cloud, DevOps, MLOps, IoT, robótica, controle e automação.
+- **Cloud e plataforma:** AWS, Azure, Google Cloud e OCI, com Terraform, Kubernetes, GitOps, serverless e FinOps.
+- **Operação:** SRE, observabilidade, AIOps, testes de carga e chaos engineering.
+- **Backend e sistemas distribuídos:** APIs, microsserviços, mensageria e arquitetura orientada a eventos.
+- **IA aplicada:** RAG, sistemas multiagente, MCP, segurança de LLMs e governança de IA.
+- **Engenharia de origem:** sistemas embarcados, IoT, controle, automação industrial e projeto de hardware.
 
-O trabalho vai de modelos de Machine Learning, RAG e sistemas multiagente a APIs, microsserviços, arquiteturas orientadas a eventos, plataformas de dados, infraestrutura cloud-native, observabilidade e governança de IA.
+Cada projeto parte de uma regra: só vale o que foi medido. Testes, evidências versionadas e ambientes reais
+desmontados com verificação ficam no lugar de promessas.
 
-### Direção de engenharia
-
-Dados → Inteligência → Decisão → Execução
-
-Meu objetivo é ir além do modelo isolado e trabalhar o sistema completo em que ele opera: arquitetura, integração, escala, observabilidade, segurança, governança e operação.
+> **Dados → Inteligência → Decisão → Execução**, com arquitetura, observabilidade, segurança e custo tratados desde o início.
 
 ---
 
 ## Atualmente
 
-🔬 Pesquisa aplicada em Inteligência Artificial, Machine Learning, sistemas inteligentes, automação e aplicações orientadas a dados.
-
-🛠️ Desenvolvimento de projetos autorais em AI/ML, Data Engineering, Agentic AI, RAG, SaaS, arquitetura de software, cloud e automação.
-
-🚀 Evolução de projetos de portfólio para arquiteturas mais completas, com System Design, DDD, microsserviços, mensageria, Kubernetes, MLOps, observabilidade e AI Security.
-
-🎯 Foco profissional em AI/ML Engineering, Data Engineering, AI Engineering, Machine Learning, Software/Solution Architecture e Intelligent Automation.
+- 🔬 **Pesquisa:** doutorado em Ciência da Computação na UFSCar, com IA aplicada, sistemas inteligentes e aplicações orientadas a dados.
+- ☁️ **Plataforma multicloud:** o [Master Cloud 360](https://github.com/Yuri-Fernando/Master-Cloud-360) usa a mesma IaC do emulador local à nuvem real. Já passou por AWS, Azure (Databricks, Unity Catalog, Data Factory), Google Cloud e OCI em sessões curtas e destruídas, e mantém uma vitrine pública permanente.
+- 📊 **Dados e ML em produção simulada:** ciclo de vida de risco de crédito (treino, validação, registro, serving isolado e drift), lakehouse medallion e qualidade de dados.
+- 🏙️ **Projetos acadêmicos aplicados:** mobilidade urbana com GTFS e análise geoespacial ([SIGTP](https://github.com/Yuri-Fernando/SIGTP-Smart-City)), e engenharia de qualidade com quality gates ([QualityFabric](https://github.com/Yuri-Fernando/QualityFabric)).
+- 🧭 **Método:** SDD (Spec-Driven Development), em que spec, design e tasks vêm antes do código. ADRs, testes como contrato e README com o estado real de cada projeto.
 
 ---
 
-## Engineering Profile — T-Shaped
+## Perfil técnico (T-shaped)
 
-Minha profundidade principal está em AI/ML e Data Engineering. A amplitude vem de arquitetura de software, sistemas distribuídos, cloud/platform engineering e sistemas inteligentes.
-
-### Visão em Markdown
-
-| Software & Solution Architecture | AI / ML / Data — Profundidade | Cloud, Platform & Systems |
+| Amplitude · Arquitetura | **Profundidade · AI / ML / Data** | Amplitude · Cloud & Sistemas |
 |:---|:---:|---:|
-| DDD • SOLID • Design Patterns | Machine Learning • Deep Learning | AWS • Docker • Kubernetes |
-| Clean / Hexagonal Architecture | Reinforcement Learning • GenAI | Terraform • IaC • CI/CD |
-| Microservices • Event-Driven | RAG • Agentic AI • MLOps | GitOps • Service Mesh |
-| Kafka • RabbitMQ • APIs | Data Engineering • Model Evaluation | Observability • Reliability |
-| System Design • ADRs • RFCs | AI Security • Adversarial ML | IoT • Robotics • Automation |
+| SDD · ADRs · System Design | Machine Learning · Deep Learning · RL | AWS · Azure · GCP · OCI |
+| Microsserviços · Event-Driven | RAG · Agentes · MCP · LLMOps | Terraform · Kubernetes · GitOps |
+| Kafka · REST · GraphQL · gRPC | Spark · Databricks · Delta · dbt | SRE · Prometheus · Grafana · AIOps |
+| Clean / Hexagonal · SOLID | MLOps · avaliação · drift · explicabilidade | FinOps · chaos · load balancing |
+| Python · Java · TypeScript · C++ · Rust | AI Security · governança · LGPD | IoT · embarcados · controle · RISC-V |
 
-### Diagrama T-Shaped
-
-```mermaid
-flowchart TB
-    subgraph B["AMPLITUDE DE ENGENHARIA"]
-        direction LR
-        A["Software & Solution Architecture<br/>DDD • SOLID • Design Patterns<br/>Microservices • Event-Driven<br/>System Design • APIs"]
-        C["Cloud & Platform Engineering<br/>AWS • Docker • Kubernetes<br/>Terraform • CI/CD • GitOps<br/>Service Mesh • Observability"]
-        D["Intelligent Systems<br/>IoT • Robotics • Control<br/>Automation • Embedded Systems<br/>Signal Processing"]
-    end
-
-    B --> E["AI / ML / DATA"]
-    E --> F["Machine Learning • Deep Learning • Reinforcement Learning"]
-    F --> G["Generative AI • RAG • Agentic AI • Multi-Agent Systems"]
-    G --> H["Data Engineering • MLOps • Model Evaluation"]
-    H --> I["AI Security • Adversarial Machine Learning"]
-```
-
-Esse perfil T-shaped me permite aprofundar modelos, pipelines e sistemas de IA sem perder de vista o ambiente completo no qual eles operam.
+**Stack principal:** Python · SQL · Java · TypeScript · C/C++ · Rust · FastAPI · Spring Boot · PyTorch · scikit-learn ·
+XGBoost · MLflow · LangGraph · Spark · Databricks · Unity Catalog · PostgreSQL · DuckDB · Kafka/Redpanda · Docker ·
+Kubernetes · Terraform · GitHub Actions · Prometheus · Grafana · Loki · Jaeger · n8n
 
 ---
 
-## Projetos em Destaque
+## Projetos em destaque
 
-### 👁️ [Argus — Enterprise AI & Data Platform](https://github.com/Yuri-Fernando/Argus)
-
-Plataforma full-stack de Dados & IA para Customer Intelligence e principal projeto de arquitetura do portfólio.
-
-Integra Data Engineering, Lakehouse, Data Warehouse, MDM/Golden Record, Machine Learning, RAG, sistemas multiagente, governança e infraestrutura cloud. A evolução arquitetural incorpora DDD, microsserviços, arquitetura orientada a eventos, Kafka/RabbitMQ, Java/Python, APIs distribuídas, Kubernetes, Service Mesh, Data Mesh, MLOps e AI Security.
-
-Python • Databricks • Snowflake • Spark • dbt • MLflow • LangGraph • Agno • MCP • RAG • AWS • Kubernetes • Terraform
-
-🔗 [Repositório](https://github.com/Yuri-Fernando/Argus)
-
----
-
-### ⚖️ [ThemisAI — AI Governance & Security](https://github.com/Yuri-Fernando/ThemisAI)
-
-Plataforma de governança, privacidade e avaliação de sistemas de IA sob a LGPD, com PII detection, políticas declarativas, geração de RIPD, fairness audit, red-teaming, differential privacy e verificação formal.
-
-A evolução adiciona uma camada de Adversarial Machine Learning para avaliação de ataques, comportamento sob perturbações, riscos de modelos e estratégias defensivas.
-
-Python • FastAPI • Streamlit • Machine Learning • AI Governance • Privacy • Compliance • Red Teaming • Adversarial ML
-
-🔗 [Repositório](https://github.com/Yuri-Fernando/ThemisAI)
-
----
-
-### 📈 [RetentIQ — Customer Intelligence SaaS](https://github.com/Yuri-Fernando/RetentIQ)
-
-Plataforma full-stack de inteligência de receita e retenção para e-commerce, integrando ETL, Data Warehouse, Machine Learning para churn/forecast/recomendação, API REST/GraphQL e dashboard Next.js.
-
-A evolução arquitetural explora Event-Driven Architecture, processamento assíncrono, mensageria, serviços distribuídos e observabilidade.
-
-Python • TypeScript • Next.js • Node.js • GraphQL • Machine Learning • Data Engineering • Distributed Systems
-
-🔗 [Repositório](https://github.com/Yuri-Fernando/RetentIQ)
-
----
-
-### 🏗️ [Enterprise-Automation — Cloud Platform Engineering](https://github.com/Yuri-Fernando/Enterprise-Automation)
-
-Plataforma de automação de infraestrutura AWS com abordagem Terraform-first, gerenciamento de configuração via Ansible/PowerShell, controller Python, CI/CD, segurança, observabilidade e mecanismos de self-healing.
-
-O projeto reproduz o ciclo de uma plataforma enterprise: provisionar → configurar → monitorar → detectar → diagnosticar → remediar → validar → registrar.
-
-AWS • Terraform • Ansible • PowerShell • Python • GitHub Actions • CI/CD • Observability • Self-Healing
-
-🔗 [Repositório](https://github.com/Yuri-Fernando/Enterprise-Automation)
-
----
-
-### 🛡️ [AegisLLM — LLM Security & Red Teaming](https://github.com/Yuri-Fernando/AegisLLM)
-
-Projeto orientado à segurança de aplicações baseadas em LLMs, explorando RAG security, roteamento multi-modelo, red teaming, avaliação adversarial e observabilidade.
-
-LLM Security • LLMOps • RAG Security • Red Teaming • AI Governance • Observability
-
-🔗 [Repositório](https://github.com/Yuri-Fernando/AegisLLM)
-
----
-
-### 📜 [TRINITY — Temporal Regulatory Intelligence Network](https://github.com/Yuri-Fernando/TRINITY)
-
-Pipeline de IA para monitoramento e quantificação de incerteza regulatória, integrando ingestão documental, processamento semântico, embeddings, classificação com LLMs, índices temporais e dashboard.
-
-Python • NLP • Embeddings • LLMs • Streamlit • Regulatory Tech • Time-Series Intelligence
-
-🔗 [Repositório](https://github.com/Yuri-Fernando/TRINITY)
-
----
-
-### 🛡️ [CyberLab — AI Security & Adversarial ML Lab](https://github.com/Yuri-Fernando/CyberLab)
-
-Laboratório de segurança que cobre o ciclo completo — do pentest clássico ao **Adversarial ML** e à **detecção de fraude por IA generativa**. Principal projeto de AI Security do portfólio.
-
-Implementa, do zero em NumPy/scikit-learn, ataques e defesas de Machine Learning: data e **clean-label poisoning**, evasão **FGSM/PGD**, transferability, **model extraction/inversion**, **membership inference**, adversarial training, defensive distillation, **watermarking**, **DP-SGD** e **MLSecOps** (drift/monitoring, incident response). Na frente de fraude por IA: **voz clonada (MFCC/anti-spoofing)**, **deepfake de vídeo**, **forense de imagem (ELA)**, **phishing (URL/LLM-as-judge)** e **cadeia de custódia**. Governança com MITRE ATLAS, OWASP ML Top 10, NIST AI RMF, ISO/IEC 42001 e EU AI Act. Cobertura validada por **20/20 testes E2E**.
-
-Python • scikit-learn • NumPy • librosa • OpenCV • Adversarial ML • MLSecOps • Deepfake Detection • AI Governance
-
-🔗 [Repositório](https://github.com/Yuri-Fernando/CyberLab)
-
----
-
-## Outros Projetos Relevantes
-
-| Projeto | Área | Foco técnico |
+| Projeto | O que é | Stack |
 |---|---|---|
-| [Self-Evolving RL-PID AGV](https://github.com/Yuri-Fernando/Self_Evolving_RL_PID-AGV) | Robotics / RL | Reinforcement Learning • PID • Adaptive Control • AGV • Adversarial RL |
-| [OmniMind AI OS](https://github.com/Yuri-Fernando/OmniMind_AI_OS) | Agentic AI | Planning • RAG • Memory • Multi-Agent Systems • AI Infrastructure |
-| [Churn Intelligence](https://github.com/Yuri-Fernando/Churn_intelligence) | ML / Data | Churn • RAG • FastAPI • MLflow • Streaming • Model Evaluation |
-| [VisionGuard](https://github.com/Yuri-Fernando/OOP_Project) | Computer Vision | YOLOv8 • OpenCV • ResNet • Event-Driven Vision • Adversarial CV |
-| [AI Network Optimizer](https://github.com/Yuri-Fernando/AI-Network-Optimizer) | Telecom / ML | O-RAN • xApp • Machine Learning • gRPC • Kubernetes |
-| [AuditFlow](https://github.com/Yuri-Fernando/Projeto-RPA-Contabil_Inteligente) | Automation / BI | RPA • ETL • ML • Explainable AI • BI |
-| [RiskCredit](https://github.com/Yuri-Fernando/RiskCredit) | Credit Risk / ML | Classification • Explainability • Risk Modeling |
-| [Credit Score Predictor](https://github.com/Yuri-Fernando/Credit-Score-Predictor---AWS-Streamlit) | ML + Cloud | AWS • Lambda • SageMaker • API Gateway • DynamoDB |
-| [Product Recommendation NLP + Graph](https://github.com/Yuri-Fernando/Recomendacao-de-produtos-NLP_Grafo) | Recommendation Systems | DistilBERT • Graphs • PyTorch • NLP |
-| [Voice Anti-Spoofing](https://github.com/Yuri-Fernando/Voice-Anti-Spoofing) | AI Security | DSP • Deep Learning • Voice Biometrics • PAD • Audio Deepfake Detection |
-| [AuraSense](https://github.com/Yuri-Fernando/AuraSense) | AI + Signal Processing | DSP • Machine Learning • Sensor Data • Intelligent Systems |
-| [QAOA Portfolio](https://github.com/Yuri-Fernando/Projeto-Quantico-QAOA) | Quantum Computing | Qiskit • QAOA • QUBO • Portfolio Optimization |
-| [Agente-RAG](https://github.com/Yuri-Fernando/Agente-RAG) | RAG / Automation | n8n • RAG • Google Drive • Telegram • Semantic Search |
-| [AgenteMCP](https://github.com/Yuri-Fernando/AgenteMCP) | Agentic AI | MCP • n8n • LLMs • Dynamic Tool Selection |
-| [Multi-Agent Customer Insights](https://github.com/Yuri-Fernando/Multi-Agent-Customer-Insights-OpenAI-Version) | Multi-Agent AI | Research • Analysis • Strategy • Orchestration |
-| [Agente Calendar + HubSpot](https://github.com/Yuri-Fernando/Agente-Calendar-com-Hubspot) | Business Automation | HubSpot • Google Calendar • Supabase • WhatsApp • n8n |
-| [Agente Conversacional](https://github.com/Yuri-Fernando/Agente-Conversacional) | Conversational AI | WhatsApp • GPT • Supabase • Memory • n8n |
-| [n8n](https://github.com/Yuri-Fernando/n8n) | Intelligent Automation | Agentic AI • SaaS • CRM • Marketing • Workflow Automation |
-| [Engenharia Elétrica](https://github.com/Yuri-Fernando/Engenharia_Eletrica) | Engineering R&D | IoT • Embedded Systems • Power Quality • Signal Processing |
-| [Analisador de DHT](https://github.com/Yuri-Fernando/Analisador-de-DHT) | Power Quality / IoT | ESP32 • Harmonics • THD/DHT • DSP |
-| [TCC — Smart Home Embedded](https://github.com/Yuri-Fernando/TCC) | Embedded / IoT | ARM TM4C1294 • Webserver • ThingSpeak • Automation |
-| [IoT ESP32-CAM](https://github.com/Yuri-Fernando/Iot_esp32cam) | IoT / Computer Vision | ESP32-CAM • PIR • Streaming • Home Security |
-| [Chatbot3IA](https://github.com/Yuri-Fernando/Chatbot3IA) | Conversational AI | Flask • Local ML • AI APIs • Chatbots |
-| [Heart Rate via Webcam](https://github.com/Yuri-Fernando/Monitor-de-frequencia-Cardiaca-por-WEB-CAM.) | Computer Vision / DSP | rPPG • OpenCV • Digital Filtering • Spectral Analysis |
-| [Transfer Android](https://github.com/Yuri-Fernando/Transfer_Android) | Automation | Python • ADB • File Transfer • Automation |
-| [YTDL4EDU](https://github.com/Yuri-Fernando/YTDL4EDU) | Automation / Education | Python • yt-dlp • Media Processing |
-| [IA Agentica](https://github.com/Yuri-Fernando/IA_Agentica) | Agentic AI Infrastructure | Agents • Skills • MCP Servers • Git Submodules |
-| [Projetos Pessoais](https://github.com/Yuri-Fernando/Projetos_Pessoais) | Portfolio Hub | AI • Data • Automation • Research |
-| [Profile README](https://github.com/Yuri-Fernando/Yuri-Fernando) | Portfolio | GitHub profile and technical positioning |
+| ☁️ [**Master Cloud 360**](https://github.com/Yuri-Fernando/Master-Cloud-360) | Plataforma multicloud de provas reproduzíveis: mesma IaC do emulador à nuvem real, dados, MLOps, risco de crédito, SRE, AIOps e FinOps | AWS · Azure · GCP · OCI · Terraform · EKS · Databricks · MCP |
+| 👁️ [**Argus**](https://github.com/Yuri-Fernando/Argus) | Plataforma de Dados & IA para Customer Intelligence: lakehouse, MDM, ML, RAG e agentes | Spark · dbt · MLflow · LangGraph · Kubernetes |
+| 📈 [**RetentIQ**](https://github.com/Yuri-Fernando/RetentIQ) | Inteligência de receita e retenção para e-commerce: ETL, DW, churn, forecast e recomendação | Python · Next.js · GraphQL · ML |
+| 🛡️ [**CyberLab**](https://github.com/Yuri-Fernando/CyberLab) | Segurança ofensiva e defensiva até Adversarial ML, MLSecOps e detecção de fraude por IA generativa | scikit-learn · NumPy · MITRE ATLAS · OWASP ML |
+| ⚖️ [**ThemisAI**](https://github.com/Yuri-Fernando/ThemisAI) | Governança de IA e privacidade sob a LGPD: PII, políticas declarativas, fairness e red teaming | Python · FastAPI · AI Governance |
+| 🔐 [**AegisLLM**](https://github.com/Yuri-Fernando/AegisLLM) | Gateway de segurança para múltiplos LLMs com red teaming contínuo e RAG security | LLMOps · RAG · Red Teaming |
+| 🧮 [**championchip-rv32-sky130**](https://github.com/Yuri-Fernando/championchip-rv32-sky130) | Processador RISC-V RV32I do RTL ao GDSII no SkyWater SKY130 | RTL · OpenLane 2 · SKY130 |
+| 🏭 [**Industrial-Control-Lab**](https://github.com/Yuri-Fernando/Industrial-Control-Lab) | Soft-PLC em C++17 com IEC 61131-3, Modbus TCP e gateway IIoT | C++17 · Modbus · IIoT |
+
+---
+
+## Mapa dos repositórios
+
+São 61 repositórios públicos, agrupados por área. Todos seguem o mesmo padrão de README: status real, arquitetura,
+evidências, limitações e roadmap.
 
 <details>
-<summary><b>🔗 Ver todos os repositórios públicos no GitHub</b></summary>
+<summary><b>☁️ Cloud, plataforma e DevOps</b></summary>
 
-<br>
+| Repositório | Foco |
+|---|---|
+| [Master-Cloud-360](https://github.com/Yuri-Fernando/Master-Cloud-360) | Multicloud, IaC de alvo duplo, EKS/GitOps, serverless, SRE, AIOps, FinOps, MCP |
+| [Enterprise-Automation](https://github.com/Yuri-Fernando/Enterprise-Automation) | Automação de infraestrutura AWS Terraform-first, Ansible/PowerShell, self-healing |
+| [Credit-Score-Predictor---AWS-Streamlit](https://github.com/Yuri-Fernando/Credit-Score-Predictor---AWS-Streamlit) | PD em AWS serverless: Lambda, API Gateway com JWT/Cognito, DynamoDB |
+| [RealTime-ML-Inference-Lab](https://github.com/Yuri-Fernando/RealTime-ML-Inference-Lab) | Serving de inferência em GPU: batching dinâmico, cache, admission control |
+| [QualityFabric](https://github.com/Yuri-Fernando/QualityFabric) | Engenharia de qualidade: Playwright, Newman, quality gates e histórico |
 
-A lista pública completa e atualizada está disponível em:
+</details>
 
-https://github.com/Yuri-Fernando?tab=repositories
+<details>
+<summary><b>📊 Dados, analytics e machine learning</b></summary>
+
+| Repositório | Foco |
+|---|---|
+| [Argus](https://github.com/Yuri-Fernando/Argus) | Lakehouse, MDM, ML, RAG e agentes para Customer Intelligence |
+| [RetentIQ](https://github.com/Yuri-Fernando/RetentIQ) | Receita e retenção para e-commerce, full stack |
+| [Churn_intelligence](https://github.com/Yuri-Fernando/Churn_intelligence) | Churn numa Customer Data Platform simulada, com agentes e MLflow |
+| [Jhones_IA](https://github.com/Yuri-Fernando/Jhones_IA) | Data Science automatizado: diagnóstico, limpeza, features e seleção de modelos |
+| [Recomendacao-de-produtos-NLP_Grafo](https://github.com/Yuri-Fernando/Recomendacao-de-produtos-NLP_Grafo) | Recomendação com DistilBERT e grafos de similaridade |
+| [EduMetria](https://github.com/Yuri-Fernando/EduMetria) | Medição educacional: TRI (2PL/GRM), TCT, DIF e incerteza |
+| [SIGTP-Smart-City](https://github.com/Yuri-Fernando/SIGTP-Smart-City) | Mobilidade urbana, GTFS, auditoria de dados e geoespacial (ODS 11.2) |
+| [TerraBranch](https://github.com/Yuri-Fernando/TerraBranch) | Research software para ciências da Terra: pipeline climático e geoespacial |
+| [Mineral_-Process-Inteligence](https://github.com/Yuri-Fernando/Mineral_-Process-Inteligence) | Geometalurgia, soft sensors e digital twin de processamento mineral |
+| [HospitalBridge](https://github.com/Yuri-Fernando/HospitalBridge) | Interoperabilidade hospitalar: contratos ERP sintéticos e API FastAPI |
+| [OCR](https://github.com/Yuri-Fernando/OCR) | Document Intelligence local: OCR, Docling, OpenCV e faster-whisper |
+
+</details>
+
+<details>
+<summary><b>💳 Finanças, risco e fintech</b></summary>
+
+| Repositório | Foco |
+|---|---|
+| [RiskCredit](https://github.com/Yuri-Fernando/RiskCredit) | Predição de inadimplência em cartões, com explicabilidade |
+| [IFRS17_Risk](https://github.com/Yuri-Fernando/IFRS17_Risk) | Risk Adjustment IFRS 17 com projeção de fluxos e Monte Carlo |
+| [M-A-Investment-Banking](https://github.com/Yuri-Fernando/M-A-Investment-Banking) | Workbench de M&A: demonstrativos integrados, DCF (FCFF) |
+| [Pix-Fraud-Decisioning-Lab](https://github.com/Yuri-Fernando/Pix-Fraud-Decisioning-Lab) | Decisão antifraude em Pix/TED sintéticos: regras versionadas e modelos |
+| [reconpilot-ai](https://github.com/Yuri-Fernando/reconpilot-ai) | Conciliação financeira determinística: Angular PWA, Spring Boot, PostgreSQL |
+| [Secure-Banking](https://github.com/Yuri-Fernando/Secure-Banking) | App bancário PJ em .NET MAUI: MVVM, SecureStorage e pinning SPKI |
+| [FinServe-Digital-Experience-Platform](https://github.com/Yuri-Fernando/FinServe-Digital-Experience-Platform) | Experiência digital financeira: conteúdo com compliance e analytics |
+| [SAP-FlowGuard](https://github.com/Yuri-Fernando/SAP-FlowGuard) | Torre de controle de exceções e reconciliação FI/SD/MM para S/4HANA |
+| [Projeto-RPA-Contabil_Inteligente](https://github.com/Yuri-Fernando/Projeto-RPA-Contabil_Inteligente) | AuditFlow: conciliação contábil com RPA, ETL, ML e BI |
+| [TRINITY](https://github.com/Yuri-Fernando/TRINITY) | Quantificação de incerteza regulatória com NLP e índices temporais |
+| [Projeto-Quantico-QAOA](https://github.com/Yuri-Fernando/Projeto-Quantico-QAOA) | Otimização de portfólio via QAOA (Qiskit) |
+
+</details>
+
+<details>
+<summary><b>🤖 IA generativa, agentes e automação</b></summary>
+
+| Repositório | Foco |
+|---|---|
+| [OmniMind_AI_OS](https://github.com/Yuri-Fernando/OmniMind_AI_OS) | Orquestração de agentes: planning, coordenação multiagente, RAG e memória |
+| [Engineering-CAD-AI](https://github.com/Yuri-Fernando/Engineering-CAD-AI) | CAD assistido por IA: DXF → representação intermediária com evidência |
+| [Autonomous-Scientific-Experiment-Lab](https://github.com/Yuri-Fernando/Autonomous-Scientific-Experiment-Lab) | Experimentação científica autônoma em closed loop (Bluesky/Ophyd) |
+| [Multi-Agent-Customer-Insights-OpenAI-Version](https://github.com/Yuri-Fernando/Multi-Agent-Customer-Insights-OpenAI-Version) | Pipeline multiagente de pesquisa, análise e estratégia |
+| [Agente-RAG](https://github.com/Yuri-Fernando/Agente-RAG) · [AgenteMCP](https://github.com/Yuri-Fernando/AgenteMCP) · [Agente-Conversacional](https://github.com/Yuri-Fernando/Agente-Conversacional) · [Agente-Calendar-com-Hubspot](https://github.com/Yuri-Fernando/Agente-Calendar-com-Hubspot) | Agentes em n8n: RAG multicanal, MCP, WhatsApp e CRM |
+| [n8n](https://github.com/Yuri-Fernando/n8n) | Fluxos autorais de IA agentiva, automação de processos e SaaS |
+| [Chatbot3IA](https://github.com/Yuri-Fernando/Chatbot3IA) | Três gerações de chatbot: regras, ML local e API de IA |
+
+</details>
+
+<details>
+<summary><b>🛡️ Segurança e governança de IA</b></summary>
+
+| Repositório | Foco |
+|---|---|
+| [CyberLab](https://github.com/Yuri-Fernando/CyberLab) | Pentest, Adversarial ML, MLSecOps e fraude por IA generativa |
+| [ThemisAI](https://github.com/Yuri-Fernando/ThemisAI) | Governança de IA e privacidade sob a LGPD |
+| [AegisLLM](https://github.com/Yuri-Fernando/AegisLLM) | Gateway de segurança para LLMs com red teaming contínuo |
+| [Voice-Biometrics-Anti-Spoofing](https://github.com/Yuri-Fernando/Voice-Biometrics-Anti-Spoofing) | Detecção de spoofing de voz e speaker verification (PyTorch) |
+
+</details>
+
+<details>
+<summary><b>👁️ Visão computacional e sinais</b></summary>
+
+| Repositório | Foco |
+|---|---|
+| [VisionBrain](https://github.com/Yuri-Fernando/VisionBrain) | Motor de visão orientado a câmera e eventos para edge AI |
+| [OOP_Project](https://github.com/Yuri-Fernando/OOP_Project) | VisionGuard: visão em tempo real com YOLOv8 e OpenCV |
+| [Monitor-de-frequencia-Cardiaca-por-WEB-CAM.](https://github.com/Yuri-Fernando/Monitor-de-frequencia-Cardiaca-por-WEB-CAM.) | Frequência cardíaca por rPPG via webcam |
+| [AuraSense](https://github.com/Yuri-Fernando/AuraSense) | Presença e atividade humana por sinais Wi-Fi (RSSI/CSI) |
+| [AI-Network-Optimizer](https://github.com/Yuri-Fernando/AI-Network-Optimizer) | Anomalias em métricas de rede inspiradas no O-RAN (xApp) |
+
+</details>
+
+<details>
+<summary><b>⚙️ Embarcados, IoT, controle e hardware</b></summary>
+
+| Repositório | Foco |
+|---|---|
+| [championchip-rv32-sky130](https://github.com/Yuri-Fernando/championchip-rv32-sky130) | RISC-V RV32I do RTL ao GDSII (SKY130, OpenLane 2) |
+| [Industrial-Control-Lab](https://github.com/Yuri-Fernando/Industrial-Control-Lab) | Soft-PLC C++17, IEC 61131-3, Modbus TCP e IIoT |
+| [BuildingEdge-BMS-Lab](https://github.com/Yuri-Fernando/BuildingEdge-BMS-Lab) | Telemetria predial: gateway C++17 Modbus, coletor Rust, Prometheus/Grafana |
+| [FleetCam-IoT-Video-Platform](https://github.com/Yuri-Fernando/FleetCam-IoT-Video-Platform) | Câmeras de frota com Kotlin/Spring e Kafka (outbox, projeções) |
+| [Self_Evolving_RL_PID-AGV](https://github.com/Yuri-Fernando/Self_Evolving_RL_PID-AGV) | Reinforcement Learning sobre controle PID em AGV |
+| [Analisador-de-DHT](https://github.com/Yuri-Fernando/Analisador-de-DHT) | Smart meter ESP32 para qualidade de energia (DHT) |
+| [TCC](https://github.com/Yuri-Fernando/TCC) | Controle e monitoramento residencial em ARM (TCC de Engenharia Elétrica) |
+| [Iot_esp32cam](https://github.com/Yuri-Fernando/Iot_esp32cam) | Segurança residencial com ESP32-CAM e PIR |
+
+</details>
+
+<details>
+<summary><b>🧰 Ferramentas, hubs e pesquisa</b></summary>
+
+| Repositório | Foco |
+|---|---|
+| [Projetos_Pessoais](https://github.com/Yuri-Fernando/Projetos_Pessoais) | Hub de projetos pessoais em IA, dados e automação |
+| [Engenharia_Eletrica](https://github.com/Yuri-Fernando/Engenharia_Eletrica) | Hub de P&D em Engenharia Elétrica |
+| [IA_Agentica](https://github.com/Yuri-Fernando/IA_Agentica) | Skills, agentes e MCP servers para desenvolvimento com IA agentiva |
+| [Dissertacao_mestrado](https://github.com/Yuri-Fernando/Dissertacao_mestrado) | Código da dissertação de mestrado |
+| [Transfer_Android](https://github.com/Yuri-Fernando/Transfer_Android) · [YTDL4EDU](https://github.com/Yuri-Fernando/YTDL4EDU) · [Analisador-TCP-e-UDP](https://github.com/Yuri-Fernando/Analisador-TCP-e-UDP) | Utilitários: transferência via ADB, download educacional e análise de conexões |
 
 </details>
 
 ---
 
-# Tech Stack
+## Princípios de engenharia
 
-## 🧠 Artificial Intelligence & GenAI
-
-<p>
-<img src="https://img.shields.io/badge/LLMs-412991?style=flat-square"/>
-<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG-5C3EE8?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_Agents-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/Multi--Agent_Systems-374151?style=flat-square"/>
-<img src="https://img.shields.io/badge/MCP-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-9333EA?style=flat-square"/>
-<img src="https://img.shields.io/badge/Tool_Calling-0F766E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Vector_Search-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Embeddings-0369A1?style=flat-square"/>
-</p>
-
-LangChain • LangGraph • Agno • CrewAI • OpenAI API • Claude API • RAGAS • DeepEval • Langfuse • MCP • A2A • Tool Calling • Embeddings • Vector Search
-
----
-
-## 🤖 Machine Learning & Data Science
-
-<p>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/SHAP-111827?style=flat-square"/>
-</p>
-
-Machine Learning • Deep Learning • Reinforcement Learning • NLP • Computer Vision • Feature Engineering • Model Evaluation • Explainable AI • Predictive Modeling • Anomaly Detection • Adversarial Machine Learning
-
----
-
-## 🛡️ Cybersecurity & AI Security
-
-<p>
-<img src="https://img.shields.io/badge/Adversarial_ML-B91C1C?style=flat-square"/>
-<img src="https://img.shields.io/badge/MLSecOps-7C2D12?style=flat-square"/>
-<img src="https://img.shields.io/badge/MITRE_ATLAS-D32F2F?style=flat-square"/>
-<img src="https://img.shields.io/badge/OWASP_ML_Top_10-000000?style=flat-square&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/NIST_AI_RMF-1E3A8A?style=flat-square"/>
-<img src="https://img.shields.io/badge/ISO%2FIEC_42001-374151?style=flat-square"/>
-<img src="https://img.shields.io/badge/Deepfake_Detection-6D28D9?style=flat-square"/>
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=gnu&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux_Hardening-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-</p>
-
-**Ofensiva & Defensiva:** Pentest • Reconhecimento (Nmap) • Brute Force • Malware Simulado • Linux Hardening • Defense in Depth • Incident Response
-
-**AI / ML Security:** Adversarial ML • Data & Clean-Label Poisoning • Evasion (FGSM/PGD) • Model Extraction/Inversion • Membership Inference • Adversarial Training • Defensive Distillation • Model Watermarking • Differential Privacy (DP-SGD) • MLSecOps • Drift Monitoring
-
-**Fraude por IA Generativa & Forense:** Deepfake Detection (vídeo) • Voice Cloning / Anti-Spoofing (MFCC) • AI-Generated Text & Phishing Detection • Image Forensics (ELA) • Chain of Custody • Digital Forensics
-
-**Threat Modeling & Governança:** MITRE ATLAS • OWASP ML Security Top 10 • NIST AI RMF • ISO/IEC 42001 • EU AI Act • LGPD
-
----
-
-## 📊 Data Engineering & Analytics
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/>
-<img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-</p>
-
-ETL / ELT • Data Pipelines • Data Modeling • Data Warehouse • Data Lake • Lakehouse • Data Mesh • Data Products • Medallion Architecture • Spark • Databricks • Snowflake • Delta Lake • Streaming • Data Quality • Lineage • BI
-
----
-
-## ☁️ Cloud, MLOps & Infrastructure
-
-<p>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-</p>
-
-AWS • Azure • Terraform • Infrastructure as Code • Docker • Kubernetes • Helm • Service Mesh • CI/CD • GitOps • MLflow • Model Registry • Model Serving • Drift Detection • Observability
-
----
-
-## ⚙️ Software Engineering & APIs
-
-<p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-</p>
-
-Python • Java • TypeScript • SQL • C/C++ • FastAPI • Spring Boot • REST • GraphQL • gRPC • Microservices • DDD • SOLID • Clean Architecture • Hexagonal Architecture • Design Patterns • Kafka • RabbitMQ • Event-Driven Architecture • System Design
-
----
-
-## 🔄 Automation & Intelligent Workflows
-
-<p>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-<img src="https://img.shields.io/badge/RPA-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/Workflow_Automation-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/API_Integration-0F766E?style=flat-square"/>
-</p>
-
-n8n • RPA • Workflow Orchestration • CRM Integration • WhatsApp Automation • API Integration • Business Process Automation • Agentic Workflows • Event-Driven Automation
-
----
-
-## 🔬 Applied Research & Advanced Computing
-
-Artificial Intelligence • Machine Learning • Reinforcement Learning • Distributed AI • Multi-Agent Systems • Robotics • Adaptive Control • Digital Signal Processing • Computer Vision • IoT • Embedded Systems • Optimization • Mathematical Modeling • Statistical Modeling • Monte Carlo Simulation • Quantum Computing • QAOA / QUBO
-
----
-
-## 📚 Formação & Pesquisa
-
-🎓 Doutorado em Ciência da Computação — UFSCar — em andamento
-
-Pesquisa aplicada em sistemas inteligentes, Inteligência Artificial, Machine Learning, automação, robótica e aplicações orientadas a dados.
-
-🎓 Mestrado em Engenharia Elétrica — UFSCar
-
-Pesquisa envolvendo modelagem matemática, sistemas de engenharia, processamento de sinais, qualidade de energia, IoT e sistemas embarcados.
-
-📚 Formação complementar
-
-Data Science • Data Analytics • Software Engineering • Internet of Things • Industry 4.0
-
----
-
-## Arquitetura & System Design
-
-Domain-Driven Design • SOLID • Clean Architecture • Hexagonal Architecture • Design Patterns • Microservices • Event-Driven Architecture • Kafka • RabbitMQ • REST • GraphQL • gRPC • Docker • Kubernetes • Service Mesh • Infrastructure as Code • GitOps
-
-System Design • Functional / Non-Functional Requirements • Capacity Estimation • High Availability • Scalability • Consistency • Resilience • Caching • Security • Observability • Disaster Recovery • Architectural Trade-offs
-
-ADRs • RFCs • C4 Diagrams • API Contracts • Domain Models • Runbooks • Architecture Documentation • Engineering Standards
-
----
-
-## AI Security & Adversarial Machine Learning
-
-Linha transversal de pesquisa e desenvolvimento aplicada a diferentes tipos de modelos e sistemas inteligentes.
-
-Adversarial Examples • Evasion Attacks • Data Poisoning • Model Extraction • Model Inversion • Adversarial Training • Red Teaming • LLM Security • RAG Security • Model Evaluation
-
-| Projeto | Aplicação |
+| Princípio | Como aparece nos projetos |
 |---|---|
-| [CyberLab](https://github.com/Yuri-Fernando/CyberLab) | Adversarial ML end-to-end • Poisoning • FGSM/PGD • Model Extraction/Inversion • Membership Inference • DP-SGD • MLSecOps • Deepfake/Voice/Text Detection • MITRE ATLAS • OWASP ML Top 10 • NIST AI RMF • ISO/IEC 42001 |
-| [ThemisAI](https://github.com/Yuri-Fernando/ThemisAI) | Governance gates • Model security • Adversarial evaluation |
-| [VisionGuard](https://github.com/Yuri-Fernando/OOP_Project) | FGSM • PGD • Adversarial patches • Computer Vision |
-| [RiskCredit](https://github.com/Yuri-Fernando/RiskCredit) | Feature manipulation • Evasion • Tabular ML |
-| [Self-Evolving RL-PID AGV](https://github.com/Yuri-Fernando/Self_Evolving_RL_PID-AGV) | Sensor perturbation • State attacks • Adversarial RL |
-| [AegisLLM](https://github.com/Yuri-Fernando/AegisLLM) | Prompt injection • Jailbreaks • RAG security • LLM red teaming |
+| **IA sem arquitetura vira demo.** | O modelo entra com contrato de API, versionamento, serving isolado, rollback e dono definido. |
+| **Dados sem contexto viram ruído.** | Linhagem, catálogo, qualidade medida na entrada e quarentena do que não passa, antes de qualquer métrica. |
+| **Modelo sem avaliação vira hipótese.** | Baseline independente, validação fora da amostra, drift monitorado e decisão de promoção registrada. |
+| **Sistema distribuído sem observabilidade vira investigação paranormal.** | SLOs, métricas, logs e traces correlacionados, alertas por burn-rate e runbook para cada alerta. |
+| **Automação sem integração vira tarefa isolada.** | Eventos, filas, idempotência e auditoria ligam a automação ao processo de ponta a ponta. |
+| **Nuvem sem custo controlado vira surpresa.** | Emulador primeiro, sessão real curta com orçamento e teardown verificado, custo medido e registrado. |
+| **Resultado sem evidência não conta.** | Cada número do README sai de um teste, log ou artefato com hash, e o que não foi verificado aparece como tal. |
 
 ---
 
-## Atualmente construindo
+## Formação
 
-```mermaid
-flowchart LR
-    A["AI / ML"] --> B["Data Engineering"]
-    B --> C["Software Architecture"]
-    C --> D["Distributed Systems"]
-    D --> E["Cloud & Platform"]
-    E --> F["MLOps"]
-    F --> G["AI Security & Governance"]
-    G --> H["Production AI Systems"]
-```
+🎓 **Doutorado em Ciência da Computação** — UFSCar (em andamento) · IA aplicada, sistemas inteligentes, automação e dados
 
-Estou consolidando os projetos em torno de uma pergunta de engenharia:
+🎓 **Mestrado em Engenharia Elétrica** — UFSCar · modelagem matemática, processamento de sinais, qualidade de energia, IoT e embarcados
 
-> Como transformar um modelo de IA que funciona isoladamente em um sistema inteligente escalável, observável, resiliente, seguro, governado e pronto para produção?
+📚 Formação complementar em Data Science, Data Analytics, Engenharia de Software, IoT e Indústria 4.0
 
 ---
-
-## Princípios de Engenharia
-
-> IA sem arquitetura vira demo.  
-> Dados sem contexto viram ruído.  
-> Modelo sem avaliação vira hipótese.  
-> Sistema distribuído sem observabilidade vira investigação paranormal.  
-> Automação sem integração vira tarefa isolada.
-
-Meu foco é construir sistemas nos quais IA não seja apenas uma interface de conversa ou uma feature isolada, mas parte real da arquitetura do produto.
-
----
-
-## Contato
 
 <div align="center">
 
-<a href="mailto:yuri_dubbern@hotmail.com">
-<img src="https://img.shields.io/badge/Email-yuri__dubbern%40hotmail.com-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/yuridubbern">
-<img src="https://img.shields.io/badge/LinkedIn-Yuri%20Fernando%20Dubbern-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="http://lattes.cnpq.br/7151392692642166">
-<img src="https://img.shields.io/badge/Lattes-Pesquisa-1E6B8C?style=for-the-badge"/>
-</a>
-<a href="https://linktr.ee/yuri.f.dubbern">
-<img src="https://img.shields.io/badge/Linktree-Links-43E55A?style=for-the-badge&logo=linktree&logoColor=white"/>
-</a>
+**AI · Data · Cloud · Architecture · Intelligent Systems**
 
-<br><br>
-
-### AI · Data · Architecture · Automation · Intelligent Systems
-
-Building models. Engineering the systems around them.
+Construindo modelos e a engenharia de sistemas em volta deles.
 
 </div>
