@@ -23,6 +23,8 @@ Trabalho na interseção entre Inteligência Artificial, dados e engenharia de p
 em **AI/ML e Data Engineering**: modelagem, avaliação, pipelines, lakehouse e governança de modelos. A partir desse
 núcleo, os projetos cobrem o sistema inteiro em que o modelo opera:
 
+- **Ciência e análise de dados:** análise exploratória, estatística, modelagem preditiva, séries temporais, BI e
+  storytelling com dados, do dado bruto à decisão de negócio.
 - **Cloud e plataforma:** AWS, Azure, Google Cloud e OCI, com Terraform, Kubernetes, GitOps, serverless e FinOps.
 - **Operação:** SRE, observabilidade, AIOps, testes de carga e chaos engineering.
 - **Backend e sistemas distribuídos:** APIs, microsserviços, mensageria e arquitetura orientada a eventos.
@@ -41,7 +43,9 @@ desmontados com verificação ficam no lugar de promessas.
 - 🔬 **Pesquisa:** doutorado em Ciência da Computação na UFSCar, com IA aplicada, sistemas inteligentes e aplicações orientadas a dados.
 - ☁️ **Plataforma multicloud:** o [Master Cloud 360](https://github.com/Yuri-Fernando/Master-Cloud-360) usa a mesma IaC do emulador local à nuvem real. Já passou por AWS, Azure (Databricks, Unity Catalog, Data Factory), Google Cloud e OCI em sessões curtas e destruídas, e mantém uma vitrine pública permanente.
 - 📊 **Dados e ML em produção simulada:** ciclo de vida de risco de crédito (treino, validação, registro, serving isolado e drift), lakehouse medallion e qualidade de dados.
-- 🏙️ **Projetos acadêmicos aplicados:** mobilidade urbana com GTFS e análise geoespacial ([SIGTP](https://github.com/Yuri-Fernando/SIGTP-Smart-City)), e engenharia de qualidade com quality gates ([QualityFabric](https://github.com/Yuri-Fernando/QualityFabric)).
+- 🎓 **Projetos acadêmicos:** mobilidade urbana com GTFS e análise geoespacial ([SIGTP](https://github.com/Yuri-Fernando/SIGTP-Smart-City)) e processador RISC-V do RTL ao GDSII ([championchip-rv32-sky130](https://github.com/Yuri-Fernando/championchip-rv32-sky130)).
+- 🚀 **Produtos em desenvolvimento:** um SaaS de marketing digital e o Jhones, um sistema multifuncional com módulos de trading, milhas, investimentos e um módulo de estudo estatístico de loterias (Mega-Sena).
+- 💼 **Mercado:** buscando posições em AI/ML Engineering, Data Engineering, Data Science e Cloud/Platform Engineering, levando para o time a mesma disciplina de evidência dos projetos.
 - 🧭 **Método:** SDD (Spec-Driven Development), em que spec, design e tasks vêm antes do código. ADRs, testes como contrato e README com o estado real de cada projeto.
 
 ---
@@ -72,14 +76,14 @@ Kubernetes · Terraform · GitHub Actions · Prometheus · Grafana · Loki · Ja
 | 🛡️ [**CyberLab**](https://github.com/Yuri-Fernando/CyberLab) | Segurança ofensiva e defensiva até Adversarial ML, MLSecOps e detecção de fraude por IA generativa | scikit-learn · NumPy · MITRE ATLAS · OWASP ML |
 | ⚖️ [**ThemisAI**](https://github.com/Yuri-Fernando/ThemisAI) | Governança de IA e privacidade sob a LGPD: PII, políticas declarativas, fairness e red teaming | Python · FastAPI · AI Governance |
 | 🔐 [**AegisLLM**](https://github.com/Yuri-Fernando/AegisLLM) | Gateway de segurança para múltiplos LLMs com red teaming contínuo e RAG security | LLMOps · RAG · Red Teaming |
-| 🧮 [**championchip-rv32-sky130**](https://github.com/Yuri-Fernando/championchip-rv32-sky130) | Processador RISC-V RV32I do RTL ao GDSII no SkyWater SKY130 | RTL · OpenLane 2 · SKY130 |
+| 🧮 [**championchip-rv32-sky130**](https://github.com/Yuri-Fernando/championchip-rv32-sky130) | Projeto acadêmico: processador RISC-V RV32I do RTL ao GDSII no SkyWater SKY130 | RTL · OpenLane 2 · SKY130 |
 | 🏭 [**Industrial-Control-Lab**](https://github.com/Yuri-Fernando/Industrial-Control-Lab) | Soft-PLC em C++17 com IEC 61131-3, Modbus TCP e gateway IIoT | C++17 · Modbus · IIoT |
 
 ---
 
 ## Mapa dos repositórios
 
-São 61 repositórios públicos, agrupados por área. Todos seguem o mesmo padrão de README: status real, arquitetura,
+São mais de 60 repositórios públicos, agrupados por área. Todos seguem o mesmo padrão de README: status real, arquitetura,
 evidências, limitações e roadmap.
 
 <details>
@@ -201,6 +205,37 @@ evidências, limitações e roadmap.
 | [Transfer_Android](https://github.com/Yuri-Fernando/Transfer_Android) · [YTDL4EDU](https://github.com/Yuri-Fernando/YTDL4EDU) · [Analisador-TCP-e-UDP](https://github.com/Yuri-Fernando/Analisador-TCP-e-UDP) | Utilitários: transferência via ADB, download educacional e análise de conexões |
 
 </details>
+
+<details>
+<summary><b>🧩 Stack detalhada por área</b></summary>
+
+**IA generativa e agentes:** LLMs · RAG · LangChain · LangGraph · Agno · CrewAI · OpenAI API · Claude API · MCP · A2A ·
+Tool Calling · Embeddings · Vector Search · RAGAS · DeepEval · Langfuse
+
+**Machine Learning e ciência de dados:** scikit-learn · PyTorch · TensorFlow · XGBoost · MLflow · SHAP · NLP · Computer
+Vision · Reinforcement Learning · Feature Engineering · Explainable AI · Anomaly Detection · estatística · séries temporais
+
+**Engenharia de dados e analytics:** Pandas · NumPy · PySpark · Databricks · Unity Catalog · Delta Lake · Snowflake · dbt ·
+PostgreSQL · DuckDB · Supabase · Medallion · Data Quality · Lineage · Streaming · BI
+
+**Cloud, MLOps e operação:** AWS · Azure · GCP · OCI · Terraform · Docker · Kubernetes · Helm · GitOps · GitHub Actions ·
+Model Registry · Model Serving · Drift Detection · Prometheus · Grafana · Loki · Jaeger · SLO/burn-rate · FinOps
+
+**Software e arquitetura:** Python · Java · TypeScript · SQL · C/C++ · Rust · FastAPI · Spring Boot · REST · GraphQL ·
+gRPC · Kafka · RabbitMQ · Event-Driven · Microsserviços · DDD · SOLID · Clean/Hexagonal · ADRs · RFCs · C4 · System Design
+
+**AI Security:** Adversarial ML (poisoning, FGSM/PGD, extraction, inversion, membership inference) · DP-SGD · MLSecOps ·
+LLM red teaming · prompt injection · deepfake e anti-spoofing · MITRE ATLAS · OWASP ML Top 10 · NIST AI RMF · ISO/IEC 42001 · LGPD
+
+**Automação:** n8n · RPA · orquestração de workflows · integrações de CRM e WhatsApp · automação orientada a eventos
+
+**Pesquisa aplicada:** controle adaptativo · robótica · processamento de sinais · IoT · sistemas embarcados · otimização ·
+modelagem estatística · Monte Carlo · computação quântica (QAOA/QUBO)
+
+</details>
+
+> **A pergunta que orienta os projetos:** como transformar um modelo que funciona isoladamente em um sistema
+> inteligente escalável, observável, resiliente, seguro, governado e pronto para produção?
 
 ---
 
