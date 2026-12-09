@@ -5,7 +5,7 @@
 
 ### AI/ML & Data Engineer · Cloud & Platform Engineering · Software & Solution Architecture · Applied AI Research
 
-Mestre em Engenharia Elétrica e doutorando em Ciência da Computação (UFSCar)
+Mestre em Engenharia Elétrica e Doutorando em Ciência da Computação (UFSCar)
 
 <a href="https://www.linkedin.com/in/yuridubbern"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/Yuri-Fernando?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
