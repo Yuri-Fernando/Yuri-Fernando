@@ -43,9 +43,9 @@ desmontados com verificação ficam no lugar de promessas.
 | | |
 |:---:|:---|
 | 🔬 | **Pesquisa** · doutorado em Ciência da Computação na UFSCar: IA aplicada, sistemas inteligentes e aplicações orientadas a dados |
-| ☁️ | **Plataforma multicloud** · Master Cloud 360: a mesma IaC do emulador à nuvem real em AWS, Azure (Databricks, Unity Catalog, Data Factory), Google Cloud e OCI, com sessões curtas destruídas e vitrine pública permanente |
+| ☁️ | **Plataforma multicloud** · a mesma IaC do emulador à nuvem real em AWS, Azure (Databricks, Unity Catalog, Data Factory), Google Cloud e OCI, com sessões curtas destruídas e vitrine pública permanente<br><a href="https://github.com/Yuri-Fernando/Master-Cloud-360"><img src="https://img.shields.io/badge/Master_Cloud_360-232F3E?style=flat&logo=icloud&logoColor=white" alt="Master Cloud 360"></a> |
 | 📊 | **Dados e ML** · ciclo de vida de risco de crédito (treino, validação, registro, serving isolado e drift), lakehouse medallion e qualidade de dados |
-| 🎓 | **Projetos acadêmicos** · mobilidade urbana com GTFS e análise geoespacial (SIGTP) e processador RISC-V do RTL ao GDSII (championchip) |
+| 🎓 | **Projetos acadêmicos** · mobilidade urbana com GTFS e análise geoespacial, e processador RISC-V do RTL ao GDSII<br><a href="https://github.com/Yuri-Fernando/SIGTP-Smart-City"><img src="https://img.shields.io/badge/SIGTP_Smart_City-0E7490?style=flat&logo=openstreetmap&logoColor=white" alt="SIGTP Smart City"></a> <a href="https://github.com/Yuri-Fernando/championchip-rv32-sky130"><img src="https://img.shields.io/badge/championchip_RV32_SKY130-7C3AED?style=flat&logo=riscv&logoColor=white" alt="championchip RV32 SKY130"></a> |
 | 🚀 | **Produtos em desenvolvimento** · SaaS de marketing digital e Jhones, sistema multifuncional com trading, milhas, investimentos e estudo estatístico de loterias |
 | 💼 | **Mercado** · em busca de posições em AI/ML Engineering, Data Engineering, Data Science e Cloud/Platform Engineering |
 | 🧭 | **Método** · SDD (Spec-Driven Development): spec, design e tasks antes do código, ADRs, testes como contrato e README com o estado real |
